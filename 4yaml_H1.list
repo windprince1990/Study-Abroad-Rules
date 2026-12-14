@@ -6,7 +6,7 @@
 
 # --- 示例（实际使用时可删掉或替换成你自己的） ---
 #匹配域名后缀（最常用，包含所有子域名）
-DOMAIN-SUFFIX,huangguo.com
+DOMAIN-SUFFIX,huangguoai.com
 DOMAIN-SUFFIX,sis001.com
 
 #精确匹配某一个完整域名
