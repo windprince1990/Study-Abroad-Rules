@@ -1,0 +1,16 @@
+# 这是一个注释行，以 # 开头的内容不会被软件读取，方便你自己做笔记
+# 常用规则类型说明：
+# DOMAIN-SUFFIX：匹配域名后缀（最常用，包含所有子域名）
+# DOMAIN：精确匹配某一个完整域名
+# DOMAIN-KEYWORD：匹配域名中包含的关键词（慎用，容易误伤）
+
+# --- 示例（实际使用时可删掉或替换成你自己的） ---
+#匹配域名后缀（最常用，包含所有子域名）
+DOMAIN-SUFFIX,jjsubmarines.com
+#DOMAIN-SUFFIX,
+
+#精确匹配某一个完整域名
+#DOMAIN,www.test.org
+
+#匹配域名中包含的关键词（慎用，容易误伤）
+#DOMAIN-KEYWORD,google
