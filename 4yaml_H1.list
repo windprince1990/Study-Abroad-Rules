@@ -8,6 +8,7 @@
 #匹配域名后缀（最常用，包含所有子域名）
 DOMAIN-SUFFIX,huangguoai.com
 DOMAIN-SUFFIX,sis001.com
+DOMAIN-SUFFIX,mypikpak.com
 
 #精确匹配某一个完整域名
 #DOMAIN,www.test.org
